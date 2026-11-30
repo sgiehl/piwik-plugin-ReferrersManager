@@ -16,7 +16,7 @@
         "DuplicateHostnameInfo": "Tänk på att värdnamnet behöver vara unikt. En kopia av värdnamnet kommer skriva över det andra.",
         "EnableSocialList": "Aktivera Matomo lista över sociala nätverk",
         "Hostname": "Värdnamn",
-        "HostnameWildcardDesc": "För regionsspecifika sökmotorer Kommer URL'en \"{}.example.com\" matcha alla ISO3166-1 alpha2 landskoder mot \"{}\". Likaså kommer \"example.{}\" matcha mot giltiga landsspecifika toppdomäner men bör användas sparsamt för att undvika \"false positives\".",
+        "HostnameWildcardDesc": "För regionsspecifika sökmotorer Kommer URL'en \"{}.exempel.se\" matcha alla ISO3166-1 alpha2 landskoder mot \"{}\". Likaså kommer \"example.{}\" matcha mot giltiga landsspecifika toppdomäner men bör användas sparsamt för att undvika \"false positives\".",
         "ManageSearchEngines": "Hantera sökmotorer",
         "ManageSocials": "Hantera sociala nätverk",
         "Parameters": "Parametrar",
