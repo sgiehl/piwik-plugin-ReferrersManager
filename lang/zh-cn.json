@@ -33,7 +33,7 @@
         "ManageSearchEnginesSocialsAndAIAssistants": "管理搜索引擎、社交网络和 AI 助手",
         "ManageSocials": "管理社交网络",
         "Parameters": "参数",
-        "PluginDescription": "这个插件可以查看和管理Matomo可以识别的搜索引擎和社交网络。",
+        "PluginDescription": "此插件可让您查看和管理 Matomo 能够识别的搜索引擎、社交网络和 AI 助手。",
         "ProvideAIAssistantData": "请提供新 AI 助手的数据。",
         "ProvideEngineData": "请提供搜索引擎的数据。",
         "ProvideSocialData": "请提供新社交网络的数据。",
