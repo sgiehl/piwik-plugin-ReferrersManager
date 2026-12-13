@@ -33,7 +33,7 @@
         "ManageSearchEnginesSocialsAndAIAssistants": "検索エンジン、ソーシャルネットワーク、AIアシスタントを管理する",
         "ManageSocials": "ソーシャルネットワークの管理",
         "Parameters": "パラメーター",
-        "PluginDescription": "このプラグインを使用すると、Matomo で認識されている検索エンジンとソーシャルネットワークを表示および管理できます。",
+        "PluginDescription": "このプラグインを使用すると、Matomo で認識される検索エンジン、ソーシャルネットワーク、AI アシスタントを表示および管理できます。",
         "ProvideAIAssistantData": "新しいAIアシスタント用のデータをご提供ください。",
         "ProvideEngineData": "サーチエンジンのデータを入力してください。",
         "ProvideSocialData": "新しいソーシャルネットワークのデータを入力してください。",
