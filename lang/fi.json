@@ -33,7 +33,7 @@
         "ManageSearchEnginesSocialsAndAIAssistants": "Hallitse hakukoneita, sosiaalisia verkostoja ja tekoälyavustajia",
         "ManageSocials": "Hallitse sosiaalisia verkostoja",
         "Parameters": "Parametrit",
-        "PluginDescription": "Tämä liitännäinen mahdollistaa Matomon tunnistamien hakukoneiden ja sosiaalisten verkostojen katselun sekä hallinnan.",
+        "PluginDescription": "Tämän lisäosan avulla voit tarkastella ja hallita hakukoneita, sosiaalisia verkostoja ja tekoälyavustajia, jotka Matomo tunnistaa.",
         "ProvideAIAssistantData": "Anna uuden tekoälyavustajan tiedot.",
         "ProvideEngineData": "Anna hakukoneen tiedot.",
         "ProvideSocialData": "Syötä tiedot uudelle sosiaaliselle verkostolle.",
